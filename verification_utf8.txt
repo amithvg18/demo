@@ -1,0 +1,31 @@
+﻿=== Traffic AI System Verification ===
+[+] Data loaded: 5625 rows found.
+[+] Simulation Time Range: 15.01s to 86397.20s
+[+] Labels found: <StringArray>
+[            'Very Low (Night)',         'Transition (AM Rise)',
+                      'Peak AM', 'Transition (Morning Calming)',
+              'Medium (Midday)',     'Transition (Pre-Peak PM)',
+                      'Peak PM',   'Transition (Evening Taper)',
+                     'Tapering']
+Length: 9, dtype: str
+[+] Model loaded successfully.
+
+[+] Global Model Accuracy: 99.93%
+
+[+] Classification Report:
+                              precision    recall  f1-score   support
+
+             Medium (Midday)       1.00      1.00      1.00      1172
+                     Peak AM       1.00      1.00      1.00       469
+                     Peak PM       1.00      1.00      1.00       586
+                    Tapering       1.00      1.00      1.00       938
+        Transition (AM Rise)       1.00      1.00      1.00       468
+  Transition (Evening Taper)       1.00      1.00      1.00       351
+Transition (Morning Calming)       0.99      1.00      1.00       234
+    Transition (Pre-Peak PM)       1.00      1.00      1.00       235
+            Very Low (Night)       1.00      1.00      1.00      1172
+
+                    accuracy                           1.00      5625
+                   macro avg       1.00      1.00      1.00      5625
+                weighted avg       1.00      1.00      1.00      5625
+
